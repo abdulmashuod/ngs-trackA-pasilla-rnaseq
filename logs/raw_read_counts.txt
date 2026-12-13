@@ -1,0 +1,4 @@
+raw_fastq/GSM461177_1_subsampled.fastqsanger: 1057657 reads
+raw_fastq/GSM461177_2_subsampled.fastqsanger: 1057657 reads
+raw_fastq/GSM461180_1_subsampled.fastqsanger: 1226483 reads
+raw_fastq/GSM461180_2_subsampled.fastqsanger: 1226483 reads

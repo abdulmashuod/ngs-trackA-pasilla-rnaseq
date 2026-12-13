@@ -1,0 +1,15 @@
+# Ignore large raw, trimmed, reference, and binary alignment files
+raw_fastq/
+trimmed_fastq/
+ref/
+submission_stage/
+*.fastq
+*.fastq.gz
+*.fastqsanger
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.zip
+star_index/

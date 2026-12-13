@@ -1,0 +1,8 @@
+	STAR --runThreadN 2 --genomeDir star_index --readFilesIn trimmed_fastq/GSM461177_1.clean.fastq.gz trimmed_fastq/GSM461177_2.clean.fastq.gz --readFilesCommand zcat --outFileNamePrefix bam/GSM461177_ --outSAMtype BAM SortedByCoordinate --limitBAMsortRAM 1500000000
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+Dec 13 17:10:30 ..... started STAR run
+Dec 13 17:10:30 ..... loading genome
+Dec 13 17:10:41 ..... started mapping
+Dec 13 17:11:28 ..... finished mapping
+Dec 13 17:11:29 ..... started sorting BAM
+Dec 13 17:11:32 ..... finished successfully

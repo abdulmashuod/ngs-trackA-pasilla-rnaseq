@@ -1,0 +1,18 @@
+=== Strandedness -s 0 ===
+Status	bam/GSM461177_Aligned.sortedByCoord.out.bam	bam/GSM461180_Aligned.sortedByCoord.out.bam
+Assigned	821929	778519
+Unassigned_MultiMapping	315322	250194
+Unassigned_NoFeatures	20072	13991
+Unassigned_Ambiguity	21351	20940
+=== Strandedness -s 1 ===
+Status	bam/GSM461177_Aligned.sortedByCoord.out.bam	bam/GSM461180_Aligned.sortedByCoord.out.bam
+Assigned	434428	401564
+Unassigned_MultiMapping	315322	250194
+Unassigned_NoFeatures	422670	405929
+Unassigned_Ambiguity	6254	5957
+=== Strandedness -s 2 ===
+Status	bam/GSM461177_Aligned.sortedByCoord.out.bam	bam/GSM461180_Aligned.sortedByCoord.out.bam
+Assigned	412193	402180
+Unassigned_MultiMapping	315322	250194
+Unassigned_NoFeatures	445246	405592
+Unassigned_Ambiguity	5913	5678

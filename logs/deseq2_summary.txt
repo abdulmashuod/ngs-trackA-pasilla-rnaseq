@@ -1,0 +1,78 @@
+=== Count Matrix & Metadata Verified ===
+Total genes in raw matrix: 23932 
+Samples: GSM461176, GSM461177, GSM461178, GSM461179, GSM461180, GSM461181, GSM461182 
+
+Genes retained after low-count filtering (>=10 in >=3 samples): 8813 
+
+estimating size factors
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+'select()' returned 1:1 mapping between keys and columns
+'select()' returned 1:1 mapping between keys and columns
+=== DESeq2 Summary (treated vs untreated; design: ~ layout + treatment) ===
+Significant at padj < 0.05 (any |log2FC|): 970 
+Significant DEGs (padj < 0.05 & |log2FC| >= 1): 209 
+  Upregulated   (log2FC >=  1): 108 
+  Downregulated (log2FC <= -1): 101 
+
+=== Target Gene Check: pasilla (ps) ===
+      gene_id symbol baseMean log2FoldChange       pvalue         padj
+1 FBgn0261552     ps 6045.645      -1.773978 5.011077e-31 1.663678e-28
+
+=== Top 10 Upregulated Genes ===
+       gene_id symbol log2FoldChange          padj
+1  FBgn0025111   Ant2       2.815435 2.361113e-157
+2  FBgn0000071    Ama       2.607397  1.379073e-54
+3  FBgn0035189 CG9119       2.893557  2.018917e-34
+4  FBgn0001226  Hsp27       1.684737  2.502611e-33
+5  FBgn0011260 Sema2a       2.238266  1.818302e-31
+6  FBgn0262733 Src64B       2.089587  1.868839e-29
+7  FBgn0031150   bves       1.261808  1.724923e-26
+8  FBgn0051092   LpR2       2.242704  2.410995e-26
+9  FBgn0003748   Treh       1.097143  7.846293e-24
+10 FBgn0001224  Hsp23       1.464413  1.509143e-23
+                          gene_name
+1  Adenine nucleotide translocase 2
+2                           Amalgam
+3           uncharacterized protein
+4             Heat shock protein 27
+5                     Semaphorin 2a
+6               Src oncogene at 64B
+7                              bves
+8             Lipophorin receptor 2
+9                         Trehalase
+10            Heat shock protein 23
+
+=== Top 10 Downregulated Genes ===
+       gene_id         symbol log2FoldChange          padj
+1  FBgn0003360           sesB      -3.163931 1.504501e-177
+2  FBgn0026562          SPARC      -2.463202 6.567139e-174
+3  FBgn0039155           Kal1      -4.608731 7.514426e-161
+4  FBgn0029167            Hml      -2.191558 1.954729e-110
+5  FBgn0035085         CG3770      -2.609458  1.312942e-84
+6  FBgn0039827         CG1544      -4.056399  6.324881e-75
+7  FBgn0264475 lncRNA:CR43883      -2.525288  2.980707e-67
+8  FBgn0034736            gas      -3.535204  7.922290e-58
+9  FBgn0029896         CG3168      -2.398970  1.502514e-51
+10 FBgn0038832        CG15695      -2.695635  3.453699e-40
+                                 gene_name
+1                       stress-sensitive B
+2  Secreted protein, acidic, cysteine-rich
+3                      Kallmann syndrome 1
+4                               Hemolectin
+5                  uncharacterized protein
+6                  uncharacterized protein
+7              long non-coding RNA:CR43883
+8                                 gasoline
+9                  uncharacterized protein
+10                 uncharacterized protein
+null device 
+          1 
+using ntop=500 top features by variance
+null device 
+          1 
+
+=== All DESeq2 CSVs saved to deseq2/ and 6 plots saved to plots/ ===

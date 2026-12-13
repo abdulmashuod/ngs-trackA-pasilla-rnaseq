@@ -1,0 +1,58 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           GSM461177_Aligned.sortedByCoord.out.bam          ||
+||                           GSM461180_Aligned.sortedByCoord.out.bam          ||
+||                                                                            ||
+||             Output file : demo_counts_s0.txt                               ||
+||                 Summary : demo_counts_s0.txt.summary                       ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : Drosophila_melanogaster.BDGP6.32.109_UCSC.gt ... ||
+||      Dir for temp files : counts_demo                                      ||
+||                                                                            ||
+||                 Threads : 2                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf ...     ||
+||    Features : 195484                                                       ||
+||    Meta-features : 23932                                                   ||
+||    Chromosomes/contigs : 29                                                ||
+||                                                                            ||
+|| Process BAM file GSM461177_Aligned.sortedByCoord.out.bam...                ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 1178674                                              ||
+||    Successfully assigned alignments : 821929 (69.7%)                       ||
+||    Running time : 0.02 minutes                                             ||
+||                                                                            ||
+|| Process BAM file GSM461180_Aligned.sortedByCoord.out.bam...                ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 1063644                                              ||
+||    Successfully assigned alignments : 778519 (73.2%)                       ||
+||    Running time : 0.02 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "counts_demo/demo_counts  ||
+|| _s0.txt.summary"                                                           ||
+||                                                                            ||
+\\============================================================================//
+

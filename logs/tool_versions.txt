@@ -1,0 +1,16 @@
+=== Environment: rnaseq ===
+FastQC v0.13.0
+fastp 1.4.0
+STAR: 2.7.10b
+samtools 1.25
+Using htslib 1.25
+
+featureCounts v2.1.1
+
+
+=== Environment: deseq2 ===
+R version 4.5.3 (2026-03-11) -- "Reassured Reassurer"
+DESeq2: 1.50.2 
+org.Dm.eg.db: 3.22.0 
+ggplot2: 4.0.5 
+pheatmap: 1.0.13 

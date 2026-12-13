@@ -1,0 +1,15 @@
+Status	bam/GSM461177_Aligned.sortedByCoord.out.bam	bam/GSM461180_Aligned.sortedByCoord.out.bam
+Assigned	821929	778519
+Unassigned_Unmapped	0	0
+Unassigned_Read_Type	0	0
+Unassigned_Singleton	0	0
+Unassigned_MappingQuality	0	0
+Unassigned_Chimera	0	0
+Unassigned_FragmentLength	0	0
+Unassigned_Duplicate	0	0
+Unassigned_MultiMapping	315322	250194
+Unassigned_Secondary	0	0
+Unassigned_NonSplit	0	0
+Unassigned_NoFeatures	20072	13991
+Unassigned_Overlapping_Length	0	0
+Unassigned_Ambiguity	21351	20940

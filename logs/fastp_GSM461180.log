@@ -1,0 +1,52 @@
+Detecting adapter sequence for read1...
+GTCCTTTCGTACTAAAATATCACAATTTTTTAAAGAT
+
+Detecting adapter sequence for read2...
+GTCCTTTCGTACTAAAATATCACAATTTTTTAAAGATA
+
+Read1 before filtering:
+total reads: 1226483
+total bases: 45379871
+Q20 bases: 42344213(93.3106%)
+Q30 bases: 40648769(89.5744%)
+Q40 bases: 38820081(85.5447%)
+
+Read2 before filtering:
+total reads: 1226483
+total bases: 45379871
+Q20 bases: 34823725(76.7383%)
+Q30 bases: 31158283(68.661%)
+Q40 bases: 28019669(61.7447%)
+
+Read1 after filtering:
+total reads: 980394
+total bases: 36257945
+Q20 bases: 34124598(94.1162%)
+Q30 bases: 32853025(90.6092%)
+Q40 bases: 31454748(86.7527%)
+
+Read2 after filtering:
+total reads: 980394
+total bases: 36256387
+Q20 bases: 30761428(84.8442%)
+Q30 bases: 27935099(77.0488%)
+Q40 bases: 25329504(69.8622%)
+
+Filtering result:
+reads passed filter: 1960788
+reads failed due to low quality: 488252
+reads failed due to too many N: 212
+reads failed due to too short: 3714
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 8629
+bases trimmed due to adapters: 113154
+
+Duplication rate: 1.32786%
+
+Insert size peak (evaluated by paired-end reads): 43
+
+JSON report: qc_trimmed/GSM461180_fastp.json
+HTML report: qc_trimmed/GSM461180_fastp.html
+
+fastp -i raw_fastq/GSM461180_1_subsampled.fastqsanger -I raw_fastq/GSM461180_2_subsampled.fastqsanger -o trimmed_fastq/GSM461180_1.clean.fastq.gz -O trimmed_fastq/GSM461180_2.clean.fastq.gz --detect_adapter_for_pe -q 20 -l 20 -h qc_trimmed/GSM461180_fastp.html -j qc_trimmed/GSM461180_fastp.json -w 2 
+fastp v1.4.0, time used: 19 seconds

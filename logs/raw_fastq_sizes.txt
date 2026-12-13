@@ -1,0 +1,5 @@
+total 590M
+-rw-r--r-- 1 skywalker skywalker 137M Dec 13 12:20 GSM461177_1_subsampled.fastqsanger
+-rw-r--r-- 1 skywalker skywalker 137M Dec 13 12:25 GSM461177_2_subsampled.fastqsanger
+-rw-r--r-- 1 skywalker skywalker 159M Dec 13 15:36 GSM461180_1_subsampled.fastqsanger
+-rw-r--r-- 1 skywalker skywalker 159M Dec 13 15:41 GSM461180_2_subsampled.fastqsanger
